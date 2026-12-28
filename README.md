@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Gardius320/Gardius320/main/assets/profile-dashboard.svg?v=2" width="100%" alt="Portfolio de Alejandro Ruiz. PetApiCare: gestión veterinaria, Clean Architecture, CQRS, JWT, 63 endpoints y 117 pruebas. Katame: finanzas personales, PWA, ASP.NET Core, PostgreSQL, 54 endpoints y 161 pruebas; en desarrollo." />
+  <img src="https://raw.githubusercontent.com/Gardius320/Gardius320/c9ab1f3d64550852cfe1685181bd1ca97689c5d4/assets/profile-dashboard.svg" width="100%" alt="Portfolio de Alejandro Ruiz. PetApiCare: gestión veterinaria, Clean Architecture, CQRS, JWT, 63 endpoints y 117 pruebas. Katame: finanzas personales, PWA, ASP.NET Core, PostgreSQL, 54 endpoints y 161 pruebas; en desarrollo." />
 </p>
 
 <h2>🔎 Explora los proyectos</h2>
