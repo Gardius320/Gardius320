@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-labelledby="title desc">
+<title id="title">Alejandro Ruiz — Backend developer portfolio</title>
+<desc id="desc">Portfolio visual de Alejandro Ruiz con los proyectos PetApiCare y Katame.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101720"/><stop offset="1" stop-color="#090d12"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ffbd38"/><stop offset="1" stop-color="#ff8a35"/></linearGradient>
+  <linearGradient id="teal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#27e0c0"/><stop offset="1" stop-color="#58c7ff"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="36"/></filter>
+</defs>
+<rect width="1200" height="660" rx="26" fill="url(#bg)"/>
+<circle cx="1110" cy="80" r="120" fill="#11c7b0" opacity=".12" filter="url(#glow)"/>
+<circle cx="1040" cy="470" r="150" fill="#ffae34" opacity=".09" filter="url(#glow)"/>
+<path d="M0 139H1200" stroke="#27313c"/>
+<rect x="44" y="42" width="48" height="48" rx="14" fill="#1a2630" stroke="#354451"/>
+<path d="M56 66h24M68 54v24" stroke="#ffb832" stroke-width="4" stroke-linecap="round"/>
+<text x="116" y="62" fill="#7d8b99" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">PORTFOLIO  /  SOFTWARE ENGINEERING</text>
+<text x="116" y="111" fill="#f3f6fa" font-family="Segoe UI,Arial,sans-serif" font-size="42" font-weight="800" letter-spacing="1">ALEJANDRO <tspan fill="#ffb632">RUIZ</tspan></text>
+<text x="824" y="70" fill="#42d8cb" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">BACKEND DEVELOPER</text>
+<text x="824" y="101" fill="#bac5d0" font-family="Segoe UI,Arial,sans-serif" font-size="17">.NET / C#  ·  APIs REST</text>
+<text x="48" y="180" fill="#c3ccd5" font-family="Segoe UI,Arial,sans-serif" font-size="18">Diseño APIs seguras y mantenibles, con foco en arquitectura y pruebas.</text>
+<text x="48" y="207" fill="#81909e" font-family="Segoe UI,Arial,sans-serif" font-size="15">React / Next.js como complemento  ·  Python en formación</text>
+<rect x="48" y="232" width="1104" height="1" fill="#27313c"/>
+<text x="48" y="270" fill="#f2f5f8" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="1">PROYECTOS DESTACADOS</text>
+<text x="1150" y="270" text-anchor="end" fill="#6e7d8b" font-family="Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="1">02  /  BUILDING IN PUBLIC</text>
+<!-- PetApiCare card -->
+<rect x="48" y="292" width="536" height="230" rx="18" fill="#111a22" stroke="#6d5225" stroke-width="1.5"/>
+<path d="M66 293h500" stroke="url(#gold)" stroke-width="4" stroke-linecap="round"/>
+<rect x="72" y="322" width="58" height="58" rx="16" fill="#18302f"/>
+<path d="M101 335v32M85 351h32" stroke="#39ded0" stroke-width="6" stroke-linecap="round"/>
+<circle cx="101" cy="351" r="19" fill="none" stroke="#39ded0" stroke-width="3"/>
+<text x="151" y="344" fill="#f7f8fa" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="750">PetApiCare</text>
+<rect x="410" y="319" width="148" height="28" rx="14" fill="#3b2d17" stroke="#9c7127"/>
+<text x="484" y="338" text-anchor="middle" fill="#ffc24a" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1">FEATURED PROJECT</text>
+<text x="151" y="371" fill="#aebac5" font-family="Segoe UI,Arial,sans-serif" font-size="15">Sistema de gestión veterinaria</text>
+<rect x="72" y="404" width="112" height="27" rx="13" fill="#202a34"/><text x="128" y="422" text-anchor="middle" fill="#c8d2dc" font-family="Segoe UI,Arial,sans-serif" font-size="12">CLEAN ARCH</text>
+<rect x="193" y="404" width="67" height="27" rx="13" fill="#202a34"/><text x="226" y="422" text-anchor="middle" fill="#c8d2dc" font-family="Segoe UI,Arial,sans-serif" font-size="12">CQRS</text>
+<rect x="269" y="404" width="58" height="27" rx="13" fill="#202a34"/><text x="298" y="422" text-anchor="middle" fill="#c8d2dc" font-family="Segoe UI,Arial,sans-serif" font-size="12">JWT</text>
+<text x="72" y="469" fill="#f0f3f6" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">63 <tspan fill="#8b99a6" font-size="13" font-weight="400">endpoints</tspan></text>
+<text x="226" y="469" fill="#f0f3f6" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">117 <tspan fill="#8b99a6" font-size="13" font-weight="400">unit tests</tspan></text>
+<text x="72" y="501" fill="#ffbd38" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1">VIEW PROJECT  ↗</text>
+<!-- Katame card -->
+<rect x="616" y="292" width="536" height="230" rx="18" fill="#111a22" stroke="#225b5a" stroke-width="1.5"/>
+<path d="M634 293h500" stroke="url(#teal)" stroke-width="4" stroke-linecap="round"/>
+<rect x="640" y="322" width="58" height="58" rx="16" fill="#153032"/>
+<path d="M654 360h31M658 354v-10h7v10M670 354v-19h7v19" fill="none" stroke="#3adccb" stroke-width="3" stroke-linejoin="round"/>
+<text x="719" y="344" fill="#f7f8fa" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="750">Katame</text>
+<rect x="1008" y="319" width="120" height="28" rx="14" fill="#143c3a" stroke="#237a73"/>
+<circle cx="1025" cy="333" r="4" fill="#3ce0c5"/><text x="1075" y="338" text-anchor="middle" fill="#57e0ca" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1">IN PROGRESS</text>
+<text x="719" y="371" fill="#aebac5" font-family="Segoe UI,Arial,sans-serif" font-size="15">Finanzas personales · PWA</text>
+<rect x="640" y="404" width="112" height="27" rx="13" fill="#202a34"/><text x="696" y="422" text-anchor="middle" fill="#c8d2dc" font-family="Segoe UI,Arial,sans-serif" font-size="12">ASP.NET CORE</text>
+<rect x="761" y="404" width="94" height="27" rx="13" fill="#202a34"/><text x="808" y="422" text-anchor="middle" fill="#c8d2dc" font-family="Segoe UI,Arial,sans-serif" font-size="12">POSTGRES</text>
+<rect x="864" y="404" width="53" height="27" rx="13" fill="#202a34"/><text x="890" y="422" text-anchor="middle" fill="#c8d2dc" font-family="Segoe UI,Arial,sans-serif" font-size="12">PWA</text>
+<text x="640" y="469" fill="#f0f3f6" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">54 <tspan fill="#8b99a6" font-size="13" font-weight="400">endpoints</tspan></text>
+<text x="794" y="469" fill="#f0f3f6" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">161 <tspan fill="#8b99a6" font-size="13" font-weight="400">automated tests</tspan></text>
+<text x="640" y="501" fill="#48d9ca" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1">VIEW PROJECT  ↗</text>
+<!-- footer panels -->
+<rect x="48" y="544" width="1104" height="78" rx="14" fill="#0e151c" stroke="#27313c"/>
+<text x="72" y="574" fill="#ffbd38" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">STACK</text>
+<text x="72" y="600" fill="#d4dce4" font-family="Segoe UI,Arial,sans-serif" font-size="14">C#  ·  .NET  ·  ASP.NET Core  ·  PostgreSQL  ·  xUnit  ·  React</text>
+<path d="M690 558v50" stroke="#2b3742"/>
+<text x="724" y="574" fill="#48d9ca" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.4">OPEN TO OPPORTUNITIES</text>
+<text x="724" y="600" fill="#d4dce4" font-family="Segoe UI,Arial,sans-serif" font-size="14">Backend junior  ·  Freelance  ·  LinkedIn / alejoruiz320</text>
+</svg>
